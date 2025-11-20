@@ -1,0 +1,13 @@
+.acc-height{
+height: 400px;
+}
+.acc_bg{
+background: radial-gradient(circle,rgba(242, 242, 242, 1) 0%, rgba(167, 184, 197, 1) 35%, rgba(245, 247, 250, 1) 100%);
+}
+.log_bg{
+    background: radial-gradient(135deg,rgba(38, 38, 38, 1) 0%, rgba(167, 184, 197, 1) 88%, rgba(245, 247, 250, 1) 100%);
+}
+body{
+    background-color: #A7B8C5;
+       padding-top: 70px;
+}

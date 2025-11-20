@@ -1,0 +1,37 @@
+.nav-color{
+    background-color: #A7B8C5;
+}
+/* input margin */
+.margin-2{
+    margin-left: 600px;
+}
+.btn-color{
+    background-color:#D6DDE6;
+}
+.btn-hover:hover{
+    box-shadow: 0px 0px 10px 1px grey;
+}
+.card-hover:hover{
+    box-shadow: 0px 0px 10px 1px grey;
+}
+.clr{
+    background-color: #D6DDE6;
+}
+.col-md-4 li{
+    list-style:none;
+    text-decoration: none;
+}
+.foot-clr{
+background-color: rgb(39, 38, 38);
+color:white;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.head{
+    margin-top: 10px;
+}
+body{
+    padding-top: 70px;
+}
