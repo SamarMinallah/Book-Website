@@ -46,7 +46,7 @@ function logout() {
     else{
           btn.innerText = "Sign In"
     }
-window.location.href="index.html"
+
 }
 
 
